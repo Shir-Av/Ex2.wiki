@@ -8,7 +8,7 @@ file -->
 
 Algo -->
 
-TSP - find TSP for your graph with the users targets.
-isConnected - check if the graph is strong connected.
-shortestPathDist - find Shortests path and returns the "distance" (weight).
-shortestPath - find Shortests path dist and returns a list of the nodes in this path.
+* TSP - find TSP for your graph with the users targets.
+* isConnected - check if the graph is strong connected.
+* shortestPathDist - find Shortests path and returns the "distance" (weight).
+* shortestPath - find Shortests path dist and returns a list of the nodes in this path.
