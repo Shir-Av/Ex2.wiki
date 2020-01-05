@@ -12,6 +12,8 @@ int Tag- used in algorithms to indicate if this edge as already been used in a p
 
 String Info - used in algorithms to indicate who the surce node is.
 
+**Methods:**
+
  public EdgeData () :  initialize constructor to defult
 
 public EdgeData (NodeData src, NodeData dest, double eWeight): initialize constructor by surce node destination node and weight.
