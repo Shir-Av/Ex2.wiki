@@ -13,9 +13,9 @@ The graph's Nodes are implemented by HashMap<Integer,node_data> and the edges ar
 * public void addNode(node_data n):  add a new node to the graph with the given node_data. this method runs in O(1) time.
 
 * public void connect(int src, int dest, double w) - Connect an edge with weight w between node src to node dest. this method runs in O(1) time.
-*  * src - the source of the edge.
-*  * dest - the destination of the edge.
-*  * w - positive weight representing the cost
+  * src - the source of the edge.
+  * dest - the destination of the edge.
+  * w - positive weight representing the cost
 
 * public Collection<node_data> getV()- This method return a pointer (shallow copy) for the collection representing all the nodes in the graph.this method runs in O(1) time.
 
