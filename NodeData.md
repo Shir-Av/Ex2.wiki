@@ -18,7 +18,7 @@ public NodeData (NodeData n): copy constructor
 
 public NodeData (int key): initialize constructor by key.
 
-note: each key is uniqe, while creating a new NodeDate's key, if the key already exist the new NodeDate will run the old one.
+**note: each key is uniqe, while creating a new NodeDate's key, if the key already exist the new NodeDate will run the old one.**
 
 public NodeData(int key, Point3D p):
 
